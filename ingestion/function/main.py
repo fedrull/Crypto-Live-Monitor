@@ -15,7 +15,16 @@ publisher = pubsub_v1.PublisherClient()
 topic_path = publisher.topic_path(PROJECT_ID, TOPIC_ID)
 
 COINBASE_URL = "https://api.exchange.coinbase.com/products/{}/ticker"
-SYMBOLS = ["BTC-USD", "ETH-USD"]
+SYMBOLS = [
+    "BTC-USD", 
+    "ETH-USD",
+    "SOL-USD",
+    "ICP-USD",
+    "XRP-USD",
+    "LINK-USD",
+    "SUI-USD",
+    "ONDO-USD",
+]
 
 
 @app.route("/ingest", methods=["POST", "GET"])
